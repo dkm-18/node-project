@@ -1,0 +1,15 @@
+function add(a,b)
+{
+  return a+b;
+}
+function mult(a,b)
+{
+  return a*b;
+}
+
+//exporting modules
+
+module.exports =
+{
+  add,mult,
+};

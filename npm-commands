@@ -1,0 +1,17 @@
+//create a packet.json file
+npm init -y
+
+//istall all dependencies listed in package.json
+npm install
+
+//to install a specidfic package and add it to json file
+npm install <package-name> --save
+
+//to update all packages 
+npm update
+
+//to remove a specific package from json 
+npm uninstall <package-name>
+
+//execute a script defined in json 
+npm run <script-name>
